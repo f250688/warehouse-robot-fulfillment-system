@@ -1,0 +1,13 @@
+# Format: LocationID Type LocationName
+L01 RACK Electronics_Aisle_1
+L02 RACK Electronics_Aisle_2
+L03 RACK Hardware_Aisle_1
+L04 RACK Hardware_Aisle_2
+L05 RACK Heavy_Storage_1
+L06 RACK Heavy_Storage_2
+L07 RACK Fast_Moving_Aisle
+L08 RACK Bulk_Storage_Bay
+L09 PACKING North_Packing_Station
+L10 PACKING South_Packing_Station
+L11 CHARGING West_Charging_Bay
+L12 CHARGING East_Charging_Bay
