@@ -1,0 +1,11 @@
+# Format: ProductID UnitWeight ReorderLevel ProductName
+P101 0.5 15 Wireless Mouse
+P102 1.2 10 Mechanical Keyboard
+P103 0.4 20 USB Hub
+P104 4.5 8 Monitor Stand
+P105 12.0 5 Laser Printer
+P106 8.5 6 Steel Toolbox
+P107 3.2 12 Power Drill
+P108 18.0 4 Server Chassis
+P109 2.0 25 Packaging Tape Box
+P110 22.0 3 Industrial Motor
